@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="LUMINA — Capture the Extraordinary. A curated editorial photography gallery showcasing Nature, Architecture, Wildlife, Travel, Portraits, and Urban Photography.">
+  <meta name="theme-color" content="#0B0D10">
+  <title>LUMINA — Capture the Extraordinary</title>
+
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+
+  <!-- Editorial Typography: Playfair Display & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#gallery">Skip to gallery</a>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="LUMINA — Capture the Extraordinary">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="6" y="6" width="52" height="52" stroke="#D4AF37" stroke-width="2.5"/>
+            <circle cx="32" cy="32" r="13" stroke="#F5F5F5" stroke-width="2.5"/>
+            <circle cx="32" cy="32" r="4" fill="#D4AF37"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name"><span class="brand-outline">LU</span>MINA</span>
+          <span class="brand-tagline">Capture the Extraordinary</span>
+        </span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Open navigation menu"
+      >
+        <span class="nav-toggle-line"></span>
+        <span class="nav-toggle-line"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#hero" class="nav-link is-active" data-nav-section="hero">exhibition</a></li>
+          <li><a href="#gallery" class="nav-link" data-nav-section="gallery">gallery</a></li>
+          <li><a href="#about" class="nav-link" data-nav-section="about">about</a></li>
+          <li><a href="#credits" class="nav-link" data-nav-section="credits">credits</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="hero" aria-labelledby="hero-heading">
+      <div class="hero-media">
+        <img
+          src="assets/images/hero-abisko.jpg"
+          alt="Emerald aurora borealis ribbons glowing above dark Arctic birch silhouettes and snow near Lake Tornetrask in Abisko, Sweden"
+          width="1280"
+          height="853"
+          class="hero-image"
+          decoding="async"
+          fetchpriority="high"
+        >
+        <div class="hero-scrim" aria-hidden="true"></div>
+      </div>
+
+      <div class="container hero-content">
+        <p class="hero-eyebrow">Curated Exhibition &mdash; Vol. I</p>
+        <h1 class="hero-title" id="hero-heading">Capture the<br>Extraordinary</h1>
+        <p class="hero-subtitle">
+          A quiet study of natural light, architectural geometry, human stillness, and fleeting nocturnal motion across twenty-four archival plates.
+        </p>
+        <div class="hero-actions">
+          <a href="#gallery" class="btn-primary">
+            <span>Explore Gallery</span>
+            <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6"/>
+            </svg>
+          </a>
+          <span class="hero-stat">24 Plates &middot; 6 Disciplines</span>
+        </div>
+      </div>
+
+      <div class="hero-caption" aria-hidden="true">
+        <span>Abisko National Park &mdash; Pavel Shyshkouski (CC BY-SA 4.0)</span>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section" id="gallery" aria-labelledby="gallery-heading">
+      <div class="container">
+        <header class="gallery-intro">
+          <div class="gallery-intro-copy">
+            <p class="section-eyebrow">The Collection</p>
+            <h2 class="section-title" id="gallery-heading">Selected Works</h2>
+          </div>
+          <div class="gallery-intro-meta">
+            <p class="gallery-lead">
+              Filter by visual discipline or select any frame to enter the full-screen plate viewer.
+            </p>
+            <p class="gallery-status" id="gallery-status" aria-live="polite">
+              Showing <span id="visible-count">24</span> of 24 plates &mdash; <span id="active-category-label">All</span>
+            </p>
+          </div>
+        </header>
+
+        <div class="gallery-layout">
+          <!-- Left Editorial Category Rail (Reference Inspired) -->
+          <aside class="gallery-sidebar" aria-label="Gallery category filter">
+            <div class="sidebar-top">
+              <span class="sidebar-arrow" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M19 12H5M11 6l-6 6 6 6"/>
+                </svg>
+              </span>
+              <span class="sidebar-label">Disciplines</span>
+            </div>
+
+            <div class="category-nav" role="group" aria-label="Filter photographs by category" id="category-filters">
+              <button type="button" class="category-btn is-active" data-category="All" aria-pressed="true">
+                <span class="category-indicator" aria-hidden="true">&mdash;</span>
+                <span class="category-name">All</span>
+                <span class="category-count">24</span>
+              </button>
+              <button type="button" class="category-btn" data-category="Nature" aria-pressed="false">
+                <span class="category-indicator" aria-hidden="true">&mdash;</span>
+                <span class="category-name">Nature</span>
+                <span class="category-count">04</span>
+              </button>
+              <button type="button" class="category-btn" data-category="Architecture" aria-pressed="false">
+                <span class="category-indicator" aria-hidden="true">&mdash;</span>
+                <span class="category-name">Architecture</span>
+                <span class="category-count">04</span>
+              </button>
+              <button type="button" class="category-btn" data-category="Wildlife" aria-pressed="false">
+                <span class="category-indicator" aria-hidden="true">&mdash;</span>
+                <span class="category-name">Wildlife</span>
+                <span class="category-count">04</span>
+              </button>
+              <button type="button" class="category-btn" data-category="Travel" aria-pressed="false">
+                <span class="category-indicator" aria-hidden="true">&mdash;</span>
+                <span class="category-name">Travel</span>
+                <span class="category-count">04</span>
+              </button>
+              <button type="button" class="category-btn" data-category="Portraits" aria-pressed="false">
+                <span class="category-indicator" aria-hidden="true">&mdash;</span>
+                <span class="category-name">Portraits</span>
+                <span class="category-count">04</span>
+              </button>
+              <button type="button" class="category-btn" data-category="Urban Photography" aria-pressed="false">
+                <span class="category-indicator" aria-hidden="true">&mdash;</span>
+                <span class="category-name">Urban Photography</span>
+                <span class="category-count">04</span>
+              </button>
+            </div>
+
+            <div class="sidebar-footer" aria-hidden="true">
+              <span class="archive-years">2021 &mdash; 2025</span>
+              <span class="archive-note">Open Archival Plates</span>
+            </div>
+          </aside>
+
+          <!-- Responsive Masonry Image Grid -->
+          <div class="gallery-stage">
+            <div class="masonry-grid" id="gallery-grid" aria-label="Photography gallery">
+              <!-- Populated dynamically by js/script.js -->
+            </div>
+            <p class="gallery-empty" id="gallery-empty" hidden>
+              No photographs found for this discipline.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Minimal About Section -->
+    <section class="about-section" id="about" aria-labelledby="about-heading">
+      <div class="container about-grid">
+        <div class="about-header">
+          <p class="section-eyebrow">About LUMINA</p>
+          <h2 class="section-title" id="about-heading">Light, Patience,<br>and Restraint</h2>
+        </div>
+
+        <div class="about-body">
+          <p class="about-lead">
+            LUMINA is an independent digital exhibition space devoted to intentional visual storytelling. Stripped of ornament and visual noise, each frame is presented as an archival plate where shadow, texture, and negative space hold equal weight.
+          </p>
+          <p class="about-copy">
+            Curated across six core disciplines &mdash; Nature, Architecture, Wildlife, Travel, Portraits, and Urban Photography &mdash; this collection brings together open-licensed fine-art photographs from independent photographers around the world, built with semantic HTML5, modern CSS Grid masonry, and accessible vanilla JavaScript.
+          </p>
+
+          <dl class="about-metrics">
+            <div class="metric">
+              <dt>Archival Plates</dt>
+              <dd>24</dd>
+            </div>
+            <div class="metric">
+              <dt>Visual Disciplines</dt>
+              <dd>06</dd>
+            </div>
+            <div class="metric">
+              <dt>Open Licensing</dt>
+              <dd>CC / PD</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- Attribution & Licensing Section -->
+    <section class="credits-section" id="credits" aria-labelledby="credits-heading">
+      <div class="container">
+        <div class="credits-header">
+          <div>
+            <p class="section-eyebrow">Attribution &amp; Licensing</p>
+            <h2 class="credits-title" id="credits-heading">Photographic Credits</h2>
+          </div>
+          <p class="credits-note">
+            All works are sourced from Wikimedia Commons Featured &amp; Quality collections under Creative Commons or Public Domain licenses. Full photographer credits and license terms accompany every plate.
+          </p>
+        </div>
+
+        <details class="credits-accordion">
+          <summary class="credits-toggle">
+            <span>View complete 25-plate attribution index</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M6 9l6 6 6-6"/>
+            </svg>
+          </summary>
+          <div class="credits-list" id="credits-list">
+            <!-- Populated dynamically by js/script.js -->
+          </div>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#top" class="brand-name footer-logo"><span class="brand-outline">LU</span>MINA</a>
+        <p class="footer-tagline">Capture the Extraordinary &mdash; Editorial Photography Archive.</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <div class="footer-col">
+          <h3 class="footer-heading">Navigation</h3>
+          <ul>
+            <li><a href="#hero">Exhibition</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#credits">Image Credits</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3 class="footer-heading">Disciplines</h3>
+          <ul>
+            <li><button type="button" class="footer-filter-link" data-footer-category="Nature">Nature</button></li>
+            <li><button type="button" class="footer-filter-link" data-footer-category="Architecture">Architecture</button></li>
+            <li><button type="button" class="footer-filter-link" data-footer-category="Wildlife">Wildlife</button></li>
+            <li><button type="button" class="footer-filter-link" data-footer-category="Travel">Travel</button></li>
+            <li><button type="button" class="footer-filter-link" data-footer-category="Portraits">Portraits</button></li>
+            <li><button type="button" class="footer-filter-link" data-footer-category="Urban Photography">Urban Photography</button></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 LUMINA Photography Gallery. Crafted for CodeAlpha Frontend Development Internship (Task 1).</p>
+      <a href="#top" class="back-to-top" aria-label="Back to top">
+        <span>Top</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <path d="M12 19V5M6 11l6-6 6 6"/>
+        </svg>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Full-Screen Accessible Lightbox -->
+  <div
+    class="lightbox"
+    id="lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightbox-title"
+    aria-describedby="lightbox-meta"
+    hidden
+  >
+    <div class="lightbox-backdrop" data-lightbox-close></div>
+
+    <div class="lightbox-shell">
+      <header class="lightbox-topbar">
+        <div class="lightbox-counter" id="lightbox-counter" aria-live="polite">01 / 24</div>
+        <button
+          type="button"
+          class="lightbox-close"
+          id="lightbox-close"
+          aria-label="Close lightbox (Escape)"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M18 6L6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </header>
+
+      <div class="lightbox-stage" id="lightbox-stage">
+        <button
+          type="button"
+          class="lightbox-nav lightbox-prev"
+          id="lightbox-prev"
+          aria-label="Previous photograph (Left Arrow)"
+        >
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M15 18l-6-6 6-6"/>
+          </svg>
+        </button>
+
+        <figure class="lightbox-figure" id="lightbox-figure">
+          <div class="lightbox-image-wrap">
+            <img id="lightbox-image" src="" alt="" decoding="async">
+            <div class="lightbox-fallback" id="lightbox-fallback" hidden>
+              <span>Photograph could not be loaded.</span>
+            </div>
+          </div>
+          <figcaption class="lightbox-caption">
+            <div class="lightbox-caption-primary">
+              <span class="lightbox-category" id="lightbox-category"></span>
+              <h2 class="lightbox-title" id="lightbox-title"></h2>
+            </div>
+            <p class="lightbox-meta" id="lightbox-meta"></p>
+          </figcaption>
+        </figure>
+
+        <button
+          type="button"
+          class="lightbox-nav lightbox-next"
+          id="lightbox-next"
+          aria-label="Next photograph (Right Arrow)"
+        >
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M9 18l6-6-6-6"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
